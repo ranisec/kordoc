@@ -1,3 +1,7 @@
+> **이 저장소는 트림 포크입니다.** 원본 [chrisryugj/kordoc](https://github.com/chrisryugj/kordoc)(MIT, LICENSE 유지)에서 로컬에서 실제로 쓰는 부분(src/·templates/·THIRD_PARTY/·패키지 메타데이터)만 남겼습니다. 버전 4.26.12 고정, 외부 전송 차단 런처(KORDOC_OFFLINE=1, serve/watch/setup/mcp/OCR 다운로드 차단)로만 실행합니다. 아래 원본 README의 `npx`·`@latest` 설치 안내는 따르지 않습니다. 상세는 [ADOPTION.md](ADOPTION.md) 참조. (2026-12-25 적용)
+
+---
+
 # kordoc
 
 **모두 파싱해버리겠다.**
